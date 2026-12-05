@@ -1,0 +1,49 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #15172b;
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 35px 20px;
+    background: linear-gradient(120deg, #ed5b45, #f2a23a);
+}
+
+header h1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+.saldo, .bienvenida {
+    background: #242744;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 16px;
+    max-width: 600px;
+}
+
+#dinero {
+    color: #65e6a1;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+button {
+    background: #f2a23a;
+    color: #17172b;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.04);
+}
