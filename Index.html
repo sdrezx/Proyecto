@@ -21,83 +21,142 @@
     </header>
 
     <main>
-        <section class="hero">
-            <div class="hero-content">
-                <span class="eyebrow">UN UNIVERSO POR DESCUBRIR</span>
-                <h1>El Perú tiene<br>muchas historias.</h1>
-                <p>
-                    Descubre personajes, lugares, leyendas y
-                    tesoros culturales. ¡Colecciónalos todos!
-                </p>
-                <button id="explore-button">
-                    Explorar el universo →
-                </button>
-            </div>
 
-            <div class="hero-decoration">
-                <span>🏔️</span>
-                <span>🏛️</span>
-                <span>🌞</span>
-            </div>
-        </section>
+        <div id="home-section">
 
-        <section class="section">
-            <div class="section-heading">
+            <section class="hero">
+                <div class="hero-content">
+                    <span class="eyebrow">UN UNIVERSO POR DESCUBRIR</span>
+                    <h1>Colecciona las<br>historias del Perú.</h1>
+                    <p>
+                        Descubre personajes, lugares, leyendas y
+                        tesoros culturales. ¡Colecciónalos todos!
+                    </p>
+                    <button id="explore-button">
+                        Abrir paquetes →
+                    </button>
+                </div>
+
+                <div class="hero-decoration">
+                    <span>🏔️</span>
+                    <span>🏛️</span>
+                    <span>🌞</span>
+                </div>
+            </section>
+
+            <section class="section">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">TU COLECCIÓN</span>
+                        <h2>¿Qué quieres hacer?</h2>
+                    </div>
+                </div>
+
+                <div class="menu-grid">
+
+                    <button class="menu-card" data-section="tienda">
+                        <div class="card-info">
+                            <span class="card-icon">🎁</span>
+                            <h3>Tienda</h3>
+                            <p>Abre paquetes y descubre cartas.</p>
+                        </div>
+                        <span class="card-link">→</span>
+                    </button>
+
+                    <button class="menu-card" data-section="colecciones">
+                        <div class="card-info">
+                            <span class="card-icon">🏆</span>
+                            <h3>Colecciones</h3>
+                            <p>Completa categorías y consigue premios.</p>
+                        </div>
+                        <span class="card-link">→</span>
+                    </button>
+
+                    <button class="menu-card evolution-card" data-section="evolucion">
+                        <div class="card-info">
+                            <span class="card-icon">✨</span>
+                            <h3>Evoluciones</h3>
+                            <p>Mejora tus cartas repetidas y desbloquea nuevas apariencias.</p>
+                        </div>
+                        <span class="card-link">→</span>
+                    </button>
+
+                </div>
+            </section>
+
+            <section class="notice">
+                <span>🌎</span>
                 <div>
-                    <span class="eyebrow">TU AVENTURA</span>
-                    <h2>¿Qué quieres hacer?</h2>
+                    <h3>Un Perú por descubrir</h3>
+                    <p>
+                        Seis categorías, cientos de historias
+                        y una colección por construir.
+                    </p>
+                </div>
+            </section>
+
+            <p id="message" class="message" aria-live="polite">
+                ¡Bienvenido a PERÚVERSE!
+            </p>
+
+        </div>
+
+        <section id="inventory-section" hidden>
+
+            <div class="section-heading">
+                <span class="eyebrow">TU COLECCIÓN</span>
+                <h2>📦 Inventario</h2>
+                <p>Administra tus paquetes y cartas repetidas.</p>
+            </div>
+
+            <div class="inventory-tabs">
+
+                <button class="inventory-tab active" data-tab="packages">
+                    📦 Paquetes
+                </button>
+
+                <button class="inventory-tab" data-tab="duplicates">
+                    🃏 Repetidas
+                </button>
+
+            </div>
+
+            <div id="packages-content" class="inventory-content">
+                <h3>Tus paquetes</h3>
+
+                <div id="packages-grid">
+                    <div class="empty-inventory">
+                        <span>🎁</span>
+                        <h3>Tu inventario está vacío</h3>
+                        <p>Cuando consigas paquetes, aparecerán aquí.</p>
+                    </div>
                 </div>
             </div>
 
-            <div class="menu-grid">
-                <button class="menu-card" data-section="tienda">
-                    <span class="card-icon">🎁</span>
-                    <h3>Tienda</h3>
-                    <p>Abre paquetes y descubre cartas.</p>
-                    <span class="card-link">Explorar →</span>
-                </button>
+            <div id="duplicates-content" class="inventory-content" hidden>
+                <h3>Cartas repetidas</h3>
 
-                <button class="menu-card" data-section="album">
-                    <span class="card-icon">📖</span>
-                    <h3>Mi álbum</h3>
-                    <p>Observa todas tus cartas.</p>
-                    <span class="card-link">Ver álbum →</span>
-                </button>
-
-                <button class="menu-card" data-section="colecciones">
-                    <span class="card-icon">🏆</span>
-                    <h3>Colecciones</h3>
-                    <p>Completa categorías y consigue premios.</p>
-                    <span class="card-link">Descubrir →</span>
-                </button>
-
-                <button class="menu-card" data-section="evolucion">
-                    <span class="card-icon">✨</span>
-                    <h3>Evoluciones</h3>
-                    <p>Mejora tus cartas repetidas.</p>
-                    <span class="card-link">Evolucionar →</span>
-                </button>
+                <div id="duplicates-grid">
+                    <div class="empty-inventory">
+                        <span>🃏</span>
+                        <h3>Aún no tienes cartas repetidas</h3>
+                        <p>Las cartas duplicadas que consigas aparecerán aquí.</p>
+                    </div>
+                </div>
             </div>
+
+            <button id="back-home">
+                ← Volver al menú
+            </button>
+
         </section>
 
-        <section class="notice">
-            <span>🌎</span>
-            <div>
-                <h3>Un Perú por descubrir</h3>
-                <p>
-                    Seis categorías, cientos de historias
-                    y una colección por construir.
-                </p>
-            </div>
-        </section>
-
-        <p id="message" class="message" aria-live="polite">
-            ¡Bienvenido a PERÚVERSE!
-        </p>
     </main>
 
     <footer>
         <p>PERÚVERSE © 2026 · Un universo inspirado en el Perú 🇵🇪</p>
+        <p>Hecho por s_drezx</p>
     </footer>
 
     <script src="script.js"></script>
