@@ -1,7 +1,7 @@
 
 import { initNavigation, initMenuMessages } from "./ui.js";
 import { initInventoryTabs } from "./inventory.js";
-import { loadGame } from "./state.js";
+import { gameState, loadGame, saveGame } from "./state.js";
 
 // INICIO DE PERÚVERSE
 
@@ -9,6 +9,9 @@ function initGame() {
 
     // Cargar datos guardados
     loadGame();
+    
+    console.log("Estado del jugador:", gameState);
+    saveGame();
 
     // Inicializar navegación
     initNavigation();
